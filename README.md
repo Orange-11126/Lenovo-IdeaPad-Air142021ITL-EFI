@@ -1,0 +1,2 @@
+# Lenovo-IdeaPad-Air142021ITL-EFI
+联想小新Air142021ITL-EFI
